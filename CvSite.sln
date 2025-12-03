@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitHubService", "GitHubService\GitHubService.csproj", "{38AC213B-1131-4875-A60D-F19879C88847}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CvSite.API", "CvSite.API\CvSite.API.csproj", "{FF2736C0-7590-40DF-95B6-BA0A501A5262}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38AC213B-1131-4875-A60D-F19879C88847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38AC213B-1131-4875-A60D-F19879C88847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38AC213B-1131-4875-A60D-F19879C88847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38AC213B-1131-4875-A60D-F19879C88847}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF2736C0-7590-40DF-95B6-BA0A501A5262}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF2736C0-7590-40DF-95B6-BA0A501A5262}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF2736C0-7590-40DF-95B6-BA0A501A5262}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF2736C0-7590-40DF-95B6-BA0A501A5262}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
